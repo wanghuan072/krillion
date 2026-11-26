@@ -1,0 +1,189 @@
+{
+  "gameDate": "2026-11-26",
+  "diveNumber": 134,
+  "checkedAt": "2026-11-26T06:03:48.487Z",
+  "officialSource": "https://krillion.io/api/reveal?date=2026-11-26",
+  "checked": 147316,
+  "officialAnswerTextScoreAndTierVerified": true,
+  "questions": [
+    {
+      "id": "p1",
+      "prompt": "Name a magazine",
+      "count": 118157,
+      "picks": [
+        "Popular Electronics"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Popular Electronics",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "-ette review",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": ";login:",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Name a one-word food or drink containing a double letter (like coffee)",
+      "count": 6480,
+      "picks": [
+        "Mettigel"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Mettigel",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "A'yajaawushi",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aachtchen",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Name a piece of information you can see on a sports scoreboard",
+      "count": 1583,
+      "picks": [
+        "Out-of-town scores"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Out-of-town scores",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "100+ scores",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "22 entries",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": "Name a country where elephants live in the wild",
+      "count": 51,
+      "picks": [
+        "Eritrea"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Eritrea",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Benin",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Burkina Faso",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": "Name a TV show that has a spin-off series",
+      "count": 3878,
+      "picks": [
+        "Strange Love"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Strange Love",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "¿Quién quiere casarse con mi hijo?",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "...And Mother Makes Three",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "prompt": "Name a river over 50 miles long (about 80 km)",
+      "count": 16741,
+      "picks": [
+        "Hassayampa River"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Hassayampa River",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "2-ya Nongondzhya",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A Vương River",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "prompt": "Name a type of device with a built-in microphone",
+      "count": 426,
+      "picks": [
+        "Dancing flower"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Dancing flower",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "3D camera",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Accessible pedestrian signal",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "crossCheck": {
+    "url": "https://krillionanswers.net/archive/2026-11-26/",
+    "dateDivePromptsCountsAndTopPicksMatch": true
+  }
+}
