@@ -1,0 +1,309 @@
+{
+  "gameDate": "2026-11-27",
+  "diveNumber": 135,
+  "checkedAt": "2026-11-27T06:00:53.205Z",
+  "officialSource": "https://krillion.io/api/reveal?date=2026-11-27",
+  "checked": 40532,
+  "officialAnswerTextScoreAndTierVerified": true,
+  "questions": [
+    {
+      "id": "p1",
+      "prompt": "Name a fruit that’s fuzzy, hairy, or spiky on the outside",
+      "officialCount": 8279,
+      "archiveCount": 8279,
+      "picks": [
+        "Annatto"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [
+        {
+          "answer": "Kelapa Gading coconut",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        },
+        {
+          "answer": "Pickling cucumber",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        },
+        {
+          "answer": "Ruby pineapple",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        },
+        {
+          "answer": "Ruby Red dragon fruit",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        }
+      ],
+      "currentArchiveAnswers": [
+        {
+          "text": "Annatto",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "1002 chestnut",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1005 chestnut",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Name a live-action movie released in the 2010s (1,000+ IMDb votes)",
+      "officialCount": 15762,
+      "archiveCount": 15762,
+      "picks": [
+        "The Other Side of the Wind"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [],
+      "currentArchiveAnswers": [
+        {
+          "text": "The Other Side of the Wind",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "¡Asu Mare!",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'71",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Name a way to travel in or on water",
+      "officialCount": 2517,
+      "archiveCount": 2517,
+      "picks": [
+        "Pumpkin boat"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [],
+      "currentArchiveAnswers": [
+        {
+          "text": "Pumpkin boat",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "18-foot skiff",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "64-gun ship",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": "Name a sport where you’re allowed to kick your opponent",
+      "officialCount": 597,
+      "archiveCount": 597,
+      "picks": [
+        "Bartitsu"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [],
+      "currentArchiveAnswers": [
+        {
+          "text": "Bartitsu",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "10th Planet Jiu-Jitsu",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aba güreşi",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": "Name a job that involves drawing",
+      "officialCount": 1467,
+      "archiveCount": 1467,
+      "picks": [
+        "Mambabatok"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [],
+      "currentArchiveAnswers": [
+        {
+          "text": "Mambabatok",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Aboriginal artist",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Absorption-and-adsorption engineer",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "prompt": "Name a song on a movie soundtrack from Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky",
+      "officialCount": 8226,
+      "archiveCount": 8226,
+      "picks": [
+        "Whistle Stop"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [
+        {
+          "answer": "Bibbidi-Bobbidi-Boo",
+          "earlierScore": 30,
+          "earlierTier": "Schooler",
+          "officialScore": 60,
+          "officialTier": "Rare"
+        },
+        {
+          "answer": "Send Me on My Way",
+          "earlierScore": 30,
+          "earlierTier": "Schooler",
+          "officialScore": 60,
+          "officialTier": "Rare"
+        },
+        {
+          "answer": "Whistle While You Work",
+          "earlierScore": 30,
+          "earlierTier": "Schooler",
+          "officialScore": 60,
+          "officialTier": "Rare"
+        },
+        {
+          "answer": "All Star",
+          "earlierScore": 10,
+          "earlierTier": "Plankton",
+          "officialScore": 30,
+          "officialTier": "Schooler"
+        },
+        {
+          "answer": "Circle of Life",
+          "earlierScore": 10,
+          "earlierTier": "Plankton",
+          "officialScore": 30,
+          "officialTier": "Schooler"
+        },
+        {
+          "answer": "You're Welcome",
+          "earlierScore": 10,
+          "earlierTier": "Plankton",
+          "officialScore": 30,
+          "officialTier": "Schooler"
+        }
+      ],
+      "currentArchiveAnswers": [
+        {
+          "text": "Whistle Stop",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "¡Hola Casita!",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "¡Mi Hermana!",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "prompt": "Name a term for a division of land (like a country)",
+      "officialCount": 3684,
+      "archiveCount": 3684,
+      "picks": [
+        "Condominium"
+      ],
+      "earlierRowsCompared": 16,
+      "differences": [
+        {
+          "answer": "Parliamentary constituency",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        },
+        {
+          "answer": "Protected area",
+          "earlierScore": 60,
+          "earlierTier": "Rare",
+          "officialScore": 85,
+          "officialTier": "Deep Cut"
+        },
+        {
+          "answer": "Metropolitan area",
+          "earlierScore": 30,
+          "earlierTier": "Schooler",
+          "officialScore": 60,
+          "officialTier": "Rare"
+        }
+      ],
+      "currentArchiveAnswers": [
+        {
+          "text": "Condominium",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Abadengo",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abadi",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "crossCheck": {
+    "urls": [
+      "https://krillionanswers.net/archive/2026-11-27/",
+      "https://krilliontoday.com/answers/2026-11-27"
+    ],
+    "dateDivePromptsAndTopPicksMatch": true,
+    "currentArchiveCountsAndDisplayedScoresMatch": true
+  },
+  "publication": "Current official record matches the refreshed archive counts and all displayed score/tier picks; earlier snapshot differences retained for comparison"
+}
