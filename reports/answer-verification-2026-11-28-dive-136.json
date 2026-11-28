@@ -1,0 +1,434 @@
+{
+  "gameDate": "2026-11-28",
+  "diveNumber": 136,
+  "checkedAt": "2026-11-28T05:59:05.137Z",
+  "officialSource": "https://krillion.io/api/reveal?date=2026-11-28",
+  "checked": 100865,
+  "officialAnswerTextScoreAndTierVerified": true,
+  "questions": [
+    {
+      "id": "p1",
+      "prompt": "Name a green fruit or vegetable",
+      "count": 8341,
+      "picks": [
+        "Luffa"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Luffa",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "#86 avocado",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "034 avocado",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "102 avocado",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1392 avocado",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "22-32 RZ cucumber",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "22-35 RZ cucumber",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "22-64 RZ cucumber",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3-1-1 avocado",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3X Black Jack watermelon",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
+      "count": 46675,
+      "picks": [
+        "Fordlândia"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Fordlândia",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "1.º de Enero",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "10 de Abril",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "10 de Agosto",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "11 de Noviembre",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12 de Diciembre",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12 de Julio",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12 de Octubre",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12th Street",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "13 de Abril",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify",
+      "count": 2082,
+      "picks": [
+        "Samuel E. Wright"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Samuel E. Wright",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "6 Dogs",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A. J. Pero",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aadesh Shrivastava",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Huffman",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Wilkinson",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abdul \"Duke\" Fakir",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Adam Schlesinger",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Adán Rodríguez",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Adoniran Barbosa",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",
+      "count": 6164,
+      "picks": [
+        "Gene Conley"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Gene Conley",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Aaliyah Nye",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Finch",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Henneman",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Keating",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Shattock",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Wiggins",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aasta O'Connor",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abbey Holmes",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abbie Ballard",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": "Name a first-person shooter game",
+      "count": 11236,
+      "picks": [
+        "Marine Doom"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Marine Doom",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "¡Conchazumanga!",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "¡Zombies!: Faulty Towers",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": ".38 Ambush Alley",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": ".kkrieger",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'94",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Member the Alamo?",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "+1 DMG FPS",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": ">SYS//PURGE_",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "00 Duke",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "prompt": "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
+      "count": 14820,
+      "picks": [
+        "Tom Swift"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Tom Swift",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "'Erbert",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Ntoni Malavoglia",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "103,683rd",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "327th (ant)",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "56th (ant)",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A (Every Day)",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A Kiong",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A Square",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A. J. Fikry",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "prompt": "Name a term from astrology",
+      "count": 11547,
+      "picks": [
+        "Tuskless elephant"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Tuskless elephant",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "'Utarid",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Crocodile trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Death trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Deer trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Dog trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Eagle trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Flint trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Flower trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1 Grass trecena",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "crossCheck": {
+    "url": "https://krillion-game.com/archive/2026-11-28/",
+    "dateDivePromptsCountsAndDisplayedScoresMatch": true
+  }
+}
