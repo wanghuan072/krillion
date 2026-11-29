@@ -1,0 +1,434 @@
+{
+  "gameDate": "2026-11-29",
+  "diveNumber": 137,
+  "checkedAt": "2026-11-29T06:01:41.023Z",
+  "officialSource": "https://krillion.io/api/reveal?date=2026-11-29",
+  "checked": 36231,
+  "officialAnswerTextScoreAndTierVerified": true,
+  "questions": [
+    {
+      "id": "p1",
+      "prompt": "Name a living reptile",
+      "count": 13563,
+      "picks": [
+        "Mary River turtle"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Mary River turtle",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Aaron Bauer's Bent-toed Gecko",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Bauer's Gecko",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aaron Bauer's Rock Gecko",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abacaba Tepui Anole",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abaco Island Boa",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abbott's anglehead lizard",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abbott's Day Gecko",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abd al Kuri Rock Gecko",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abd Al Kuri Skink",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Name a series with at least three movies (1000+ imdb votes)",
+      "count": 1332,
+      "picks": [
+        "Up series"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Up series",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "10 Days of a Good Man",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "11/11/11",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12 Rounds",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "13 Cameras",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1920",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1981 / 1987 / 1991 (Ricardo Trogi)",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "2000, Seen By...",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "2001 Maniacs",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "20th Century Boys",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Name something from the human body that a living person can donate to another person",
+      "count": 85,
+      "picks": [
+        "Urine"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Urine",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Abdominal wall tissue",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Amniotic fluid",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Amniotic membrane",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Chorion",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Colostrum",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Convalescent plasma",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Cord blood",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Cryoprecipitate",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Decidual stromal cells",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": "Name a clothing retailer with stores in more than one country",
+      "count": 2467,
+      "picks": [
+        "Révillon Frères"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Révillon Frères",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "#FR2",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "1.2.3",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "10 Corso Como",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "12 Storeez",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "23区",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "2XU",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3.1 Phillip Lim",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "361 Degrees",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "45R",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": "Name a body of water that touches at least two countries",
+      "count": 12314,
+      "picks": [
+        "Bidasoa River"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Bidasoa River",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "'Adwagar re Dabba",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Ayyouha",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Matalane River",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "‘Ounḏa ’Atoûte",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Ounḏoulli",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "(( Beil-Bach ))",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "(( Hirsch-Bach ))",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A Corga da Cabana Vella",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A Corga da Cuba",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "prompt": "Name a device a smartphone can do the job of",
+      "count": 804,
+      "picks": [
+        "Act of Parliament clock"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Act of Parliament clock",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "24-hour clock",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "360 camera",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3D camera",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3D scanner",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "3D television",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Accordion",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Accounting machine",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aerial camera",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "AI assistant device",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "prompt": "Name a person who has appeared on a banknote or coin issued for everyday use",
+      "count": 5666,
+      "picks": [
+        "Spencer M. Clark"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Spencer M. Clark",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "A. H. Tammsaare",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Aasmund Olavsson Vinje",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abai Qunanbaiuly",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abar-Basi",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abbé Pierre",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abd al-Malik ibn Marwan",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abdagases I",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abdagases II",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Abdissares",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "crossCheck": {
+    "url": "https://krillion-game.com/archive/2026-11-29/",
+    "dateDivePromptsCountsAndDisplayedScoresMatch": true
+  }
+}

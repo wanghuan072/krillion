@@ -16,8 +16,8 @@
     },
     "/krillion-answers-today": {
       "pageId": "krillion-answers-today",
-      "fingerprint": "1d167e6310459686bb65211eca1442ce9f5f13214e4fcbab055eac10cb8d854f",
-      "lastModified": "2026-11-28T05:59:40.847Z",
+      "fingerprint": "39f26217f07b9a375314927844f7070ed9cf7b099b1952a6143d2d057e217bac",
+      "lastModified": "2026-11-29T06:02:14.834Z",
       "indexable": true
     },
     "/games": {
@@ -134,9 +134,14 @@
     }
   },
   "answers": {
+    "2026-11-29": {
+      "fingerprint": "3b0b0bf3f43fdb4646483a132942760972dcd49c2320c6c712ba0793e539747d",
+      "lastModified": "2026-11-29T06:02:14.834Z",
+      "indexable": true
+    },
     "2026-11-28": {
-      "fingerprint": "a255194b3aae1d40b935e1d7b91703d55bd0355821470caa71bc9cb065e7c046",
-      "lastModified": "2026-11-28T05:59:40.847Z",
+      "fingerprint": "46d9d8a09ae20e011e356443647cd78c2b6a7260043298a217f1814b514e5d7f",
+      "lastModified": "2026-11-29T06:02:14.834Z",
       "indexable": true
     },
     "2026-11-27": {
