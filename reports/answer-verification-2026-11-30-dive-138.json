@@ -1,0 +1,189 @@
+{
+  "gameDate": "2026-11-30",
+  "diveNumber": 138,
+  "checkedAt": "2026-11-30T06:00:28.691Z",
+  "officialSource": "https://krillion.io/api/reveal?date=2026-11-30",
+  "checked": 12443,
+  "officialAnswerTextScoreAndTierVerified": true,
+  "questions": [
+    {
+      "id": "p1",
+      "prompt": "Name a country ending in -ia",
+      "count": 40,
+      "picks": [
+        "Saint Lucia"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Saint Lucia",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Czechia",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Gambia",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Name a bone or joint in the human body",
+      "count": 754,
+      "picks": [
+        "Patella cubiti"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Patella cubiti",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Accessory bone",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Accessory bones of the skull",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Name something used to do laundry",
+      "count": 586,
+      "picks": [
+        "Endod"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Endod",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "Acetone",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "Air conditioner",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": "Name a supply or product meant for pets",
+      "count": 2215,
+      "picks": [
+        "Pet translator"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Pet translator",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "A-frame",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "A-frame stride regulator",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": "Name a surgery or procedure people get for cosmetic reasons",
+      "count": 1658,
+      "picks": [
+        "Tagliacozzi method"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Tagliacozzi method",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "3D cheekbone rotation",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "5-FU scar injections",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "prompt": "Name a part of a musical instrument",
+      "count": 5761,
+      "picks": [
+        "Lipstick pickup"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Lipstick pickup",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "'Cello Celeste",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "'Cello Diapason",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "prompt": "Name something a weather forecast predicts",
+      "count": 1429,
+      "picks": [
+        "Thunderstorm asthma"
+      ],
+      "crossCheckedAnswers": [
+        {
+          "text": "Thunderstorm asthma",
+          "score": 100,
+          "tier": "One in a Krillion"
+        },
+        {
+          "text": "1-hour fuel moisture",
+          "score": 85,
+          "tier": "Deep Cut"
+        },
+        {
+          "text": "10-hour fuel moisture",
+          "score": 85,
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "crossCheck": {
+    "url": "https://krillionanswers.net/archive/2026-11-30/",
+    "dateDivePromptsCountsAndDisplayedScoresMatch": true
+  }
+}
